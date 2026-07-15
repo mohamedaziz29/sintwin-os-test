@@ -1,0 +1,7 @@
+188-34-152-140.sslip.io {
+    reverse_proxy open-webui:8080
+}
+
+n8n.188-34-152-140.sslip.io {
+    reverse_proxy sintwin-n8n:5678
+}

@@ -1,0 +1,22 @@
+# Variabili d'ambiente
+.env
+
+# Backup
+backup/
+backups/
+*.tar.gz
+*.zip
+
+# Log
+logs/
+*.log
+
+# Volumi Docker
+postgres-data/
+qdrant-data/
+n8n-data/
+open-webui/
+
+# File temporanei
+.DS_Store
+Thumbs.db
